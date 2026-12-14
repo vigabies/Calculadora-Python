@@ -1,32 +1,29 @@
-# 🧮 Primeira Calculadora
+# 🧮 Calculadoras em Python
 
-Projeto de uma calculadora desenvolvida para praticar lógica de programação, operações matemáticas e manipulação de valores.
+Repositório dedicado ao desenvolvimento de diferentes calculadoras utilizando **Python**, com o objetivo de praticar lógica de programação e operações matemáticas.
 
 ## 📌 Sobre o projeto
 
-A calculadora recebe um número, divide-o em três partes iguais e aplica operações matemáticas específicas em cada uma delas. Ao final, os três resultados são somados para gerar o valor final.
+Este projeto reúne uma coleção de calculadoras, cada uma desenvolvida para resolver problemas e realizar cálculos específicos.
 
-## ⚙️ Regras de cálculo
+A proposta é explorar diferentes desafios de programação e aprimorar os conhecimentos em Python.
 
-O número informado é dividido em três partes iguais:
+## 🚀 Calculadoras
 
-**1. Primeira parte**
-- Dividida por 4.
-- O resultado é somado a 7.
-- O valor obtido é elevado ao quadrado.
-- Por fim, é multiplicado por 0.257.
+| Calculadora | Descrição | Status |
+|---|---|---|
+| Primeira Calculadora | Realiza operações matemáticas a partir de um número dividido em três partes iguais. | ✅ Concluída |
+| Segunda Calculadora | Recebe N números, calcula o desvio padrão dos resultados e retorna o inverso desse valor. | Em andamento |
 
-**2. Segunda parte**
-- Elevada à potência de 2.121.
-- O resultado é dividido por 5.
-- Por fim, é somado a 1.
+*Novas calculadoras serão adicionadas ao longo do desenvolvimento do projeto.*
 
-**3. Terceira parte**
-- Mantém seu valor original, sem alterações.
+## 🎯 Objetivos
 
-## 🧾 Resultado final
+- Praticar lógica de programação.
+- Desenvolver o raciocínio matemático.
+- Explorar diferentes operações e funcionalidades do Python.
+- Aprimorar a organização e a estruturação de código.
 
-Após realizar todas as operações, os três resultados são somados, apresentando o resultado final da calculadora.
+---
 
-
-**Projeto desenvolvido para fins de aprendizado.**
+**Projeto desenvolvido para fins de estudo e aprimoramento em Python.**
