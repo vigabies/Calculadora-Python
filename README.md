@@ -13,7 +13,7 @@ A proposta é explorar diferentes desafios de programação e aprimorar os conhe
 | Calculadora | Descrição | Status |
 |---|---|---|
 | Primeira Calculadora | Realiza operações matemáticas a partir de um número dividido em três partes iguais. | ✅ Concluída |
-| Segunda Calculadora | Recebe N números, calcula o desvio padrão dos resultados e retorna o inverso desse valor. | ⏳ Em andamento |
+| Segunda Calculadora | Recebe N números, calcula o desvio padrão dos resultados e retorna o inverso desse valor. | Em andamento |
 
 *Novas calculadoras serão adicionadas ao longo do desenvolvimento do projeto.*
 
