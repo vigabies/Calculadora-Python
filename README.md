@@ -25,5 +25,4 @@ A proposta é explorar diferentes desafios de programação e aprimorar os conhe
 - Aprimorar a organização e a estruturação de código.
 
 ---
-
 **Projeto desenvolvido para fins de estudo e aprimoramento em Python.**
